@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqua Farm - ร้านขายปลาสวยงามและสัตว์น้ำ</title>
+    <!-- นำเข้าฟอนต์ภาษาไทยสวยๆ จาก Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Prompt', sans-serif;
+        }
+
+        body {
+            background-color: #f0f7ff; /* สีพื้นหลังฟ้าอ่อนสบายตา */
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        /* ส่วนหัวเว็บไซต์ (Navbar) */
+        header {
+            background: linear-gradient(135deg, #0284c7, #0369a1);
+            color: white;
+            padding: 1.5rem 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        header p {
+            font-size: 0.95rem;
+            color: #e0f2fe;
+            margin-top: 4px;
+        }
+
+        /* กล่องเนื้อหาหลัก */
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(2, 132, 199, 0.08);
+            overflow: hidden;
+            border: 1px solid #e0f2fe;
+        }
+
+        .card-header {
+            background-color: #ffffff;
+            padding: 1.25rem 1.5rem;
+            border-bottom: 2px solid #f1f5f9;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .card-header h2 {
+            font-size: 1.25rem;
+            color: #0369a1;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* การจัดแต่งตาราง */
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        thead {
+            background-color: #0ea5e9;
+            color: white;
+        }
+
+        th {
+            padding: 1rem 1.25rem;
+            font-weight: 500;
+            font-size: 0.95rem;
+            white-space: nowrap;
+        }
+
+        td {
+            padding: 1rem 1.25rem;
+            border-bottom: 1px solid #f1f5f9;
+            vertical-align: middle;
+        }
+
+        tbody tr {
+            transition: background-color 0.2s ease;
+        }
+
+        tbody tr:hover {
+            background-color: #f0f9ff; /* เปลี่ยนสีเมื่อเอาเมาส์ชี้ */
+        }
+
+        /* ตกแต่งรูปภาพสินค้า */
+        .product-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 2px solid #bae6fd;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+
+        .product-img:hover {
+            transform: scale(1.1);
+        }
+
+        /* ป้ายกำกับและราคา */
+        .badge-id {
+            background-color: #e0f2fe;
+            color: #0369a1;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+
+        .product-name {
+            font-weight: 500;
+            font-size: 1.05rem;
+            color: #0f172a;
+        }
+
+        .price {
+            font-weight: 600;
+            color: #0284c7;
+            font-size: 1.05rem;
+        }
+
+        .stock-badge {
+            background-color: #dcfce7;
+            color: #15803d;
+            padding: 4px 12px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* ปุ่มสั่งซื้อจำลอง */
+        .btn-buy {
+            background-color: #0284c7;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: background 0.2s;
+        }
+
+        .btn-buy:hover {
+            background-color: #0369a1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ส่วนหัวเว็บ -->
+    <header>
+        <h1>🐠 Aqua World ร้านขายปลาสวยงาม & สัตว์น้ำ</h1>
+        <p>คัดสรรปลาคุณภาพดี แข็งแรง สีสันสวยงาม พร้อมจัดส่งทั่วประเทศ</p>
+    </header>
+
+    <!-- ส่วนเนื้อหาหลัก -->
+    <div class="container">
+        <div class="card">
+            <div class="card-header">
+                <h2>📋 รายการสินค้าภายในร้าน</h2>
+                <span style="font-size: 0.85rem; color: #64748b;">อัปเดตสต็อกล่าสุด</span>
+            </div>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>รหัสสินค้า</th>
+                            <th>รูปภาพประกอบ</th>
+                            <th>ชื่อสินค้า</th>
+                            <th>ราคาต่อหน่วย</th>
+                            <th>หน่วยนับ</th>
+                            <th>จำนวนสินค้า</th>
+                            <th>จัดการ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- ข้อมูลเดิมของคุณ -->
+                        <tr>
+                            <td><span class="badge-id">#50</span></td>
+                            <td>
+                                <img src="https://us-fbcloud.net/wb/data/1561/1561032-img.wrdkj5.t8au._m.webp" alt="องุ่น" class="product-img">
+                            </td>
+                            <td class="product-name">องุ่น</td>
+                            <td class="price">250 ฿</td>
+                            <td>กิโลกรัม</td>
+                            <td><span class="stock-badge">150</span></td>
+                            <td><button class="btn-buy">สั่งซื้อ</button></td>
+                        </tr>
+
+                        <!-- ตัวอย่างข้อมูลปลาเพิ่มเติมเพื่อให้เห็นภาพรวมของร้าน -->
+                        <tr>
+                            <td><span class="badge-id">#51</span></td>
+                            <td>
+                                <img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=200&q=80" alt="ปลาทองหัวสิงห์" class="product-img">
+                            </td>
+                            <td class="product-name">ปลาทองหัวสิงห์ญี่ปุ่น</td>
+                            <td class="price">450 ฿</td>
+                            <td>ตัว</td>
+                            <td><span class="stock-badge">40</span></td>
+                            <td><button class="btn-buy">สั่งซื้อ</button></td>
+                        </tr>
+
+                        <tr>
+                            <td><span class="badge-id">#52</span></td>
+                            <td>
+                                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=200&q=80" alt="ปลากัดฮาฟมูน" class="product-img">
+                            </td>
+                            <td class="product-name">ปลากัดฮาฟมูน (Halfmoon)</td>
+                            <td class="price">290 ฿</td>
+                            <td>ตัว</td>
+                            <td><span class="stock-badge">85</span></td>
+                            <td><button class="btn-buy">สั่งซื้อ</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
